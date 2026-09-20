@@ -10,12 +10,11 @@
   const normalize = (text) => text.normalize('NFKD').toLowerCase()
     .replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}\s]/gu, '').replace(/\s+/g, ' ').trim();
 
-  // Read the visible publication metadata so newly added papers need no separate search index.
+  // Index visible titles so newly added papers need no separate search index.
   const papers = Array.from(document.querySelectorAll('.publication-list > li[id]'), (element) => {
     const title = element.querySelector('.publication-title').textContent.trim();
-    const authors = element.querySelector('.publication-authors').textContent.trim();
     const venue = element.querySelector('.publication-venue').textContent.trim();
-    const searchable = normalize(`${title} ${authors} ${venue}`);
+    const searchable = normalize(title);
     return { element, title, venue, searchable, words: new Set(searchable.split(' ')) };
   });
   let matches = [];
@@ -39,7 +38,7 @@
       ? paper.words.has(term) : paper.searchable.includes(term)));
     status.textContent = matches.length
       ? `${matches.length} ${matches.length === 1 ? 'paper' : 'papers'} found. Select a result or press Enter to jump to the first match.`
-      : 'No matching papers. Try another title, author, venue, or year.';
+      : 'No matching papers. Try another title or keyword.';
     results.hidden = matches.length === 0;
 
     matches.forEach((paper) => {
