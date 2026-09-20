@@ -20,6 +20,12 @@
   let matches = [];
   let composing = false;
 
+  function updateHighlight() {
+    papers.forEach((paper) => {
+      paper.element.classList.toggle('is-highlighted', `#${paper.element.id}` === window.location.hash);
+    });
+  }
+
   function hideResults() {
     results.hidden = true;
     status.textContent = '';
@@ -63,6 +69,7 @@
   function jumpTo(paper) {
     hideResults();
     window.location.hash = paper.element.id;
+    updateHighlight();
     paper.element.focus({ preventScroll: true });
     paper.element.scrollIntoView({ block: 'start' });
   }
@@ -80,6 +87,10 @@
     matches = [];
     clear.hidden = true;
     hideResults();
+    if (papers.some((paper) => `#${paper.element.id}` === window.location.hash)) {
+      window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search);
+    }
+    updateHighlight();
     input.focus();
   });
   form.addEventListener('keydown', (event) => {
@@ -89,5 +100,7 @@
     }
   });
 
+  window.addEventListener('hashchange', updateHighlight);
+  updateHighlight();
   form.hidden = false;
 })();

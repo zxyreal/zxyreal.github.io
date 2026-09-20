@@ -87,7 +87,7 @@ nav a[aria-current="page"] { color: var(--accent); }
 .publication-year::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .publication-list { list-style: none; margin: 0; padding: 0; }
 .publication-list > li { scroll-margin-top: 2rem; border-radius: 3px; }
-.publication-list > li:target { outline: 1px solid #b7cde1; outline-offset: 10px; }
+.publication-list > li.is-highlighted { outline: 1px solid #b7cde1; outline-offset: 10px; }
 .publication-list > li:focus-visible { outline: 2px solid var(--accent); outline-offset: 10px; }
 .publication-list li + li { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .publication-title { margin: 0 0 .4rem; font-size: 1.0625rem; font-weight: 650; line-height: 1.5; letter-spacing: normal; }
