@@ -93,8 +93,12 @@ nav a[aria-current="page"] { color: var(--accent); }
 .publication-title { margin: 0 0 .4rem; font-size: 1.0625rem; font-weight: 650; line-height: 1.5; letter-spacing: normal; }
 .publication-authors { margin: 0 0 .35rem; font-size: .9375rem; line-height: 1.65; }
 .publication-authors strong { color: var(--ink); font-weight: 650; }
+.publication-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .75rem; }
 .publication-venue { margin: 0; color: var(--muted); font-size: .9375rem; line-height: 1.65; }
 .publication-venue strong { color: var(--ink); font-weight: 600; }
+.publication-rankings { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; }
+.publication-rankings a { display: inline-block; padding: .1rem .45rem; border: 1px solid #dce5ee; border-radius: 3px; background: #f5f8fb; color: #405d76; font-size: .75rem; font-weight: 500; line-height: 1.5; white-space: nowrap; }
+.publication-rankings a:hover { border-color: #b7cde1; background: #edf3f9; text-decoration: none; }
 .publication-links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
 .publication-links a, .publication-links span { display: inline-flex; align-items: center; justify-content: center; min-height: 30px; padding: .15rem .7rem; border: 1px solid #cbd9e6; border-radius: 4px; font-size: .8125rem; line-height: 1.5; }
 .publication-links a:hover { background: #f2f7fc; text-decoration: none; }
