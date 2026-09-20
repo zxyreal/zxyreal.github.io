@@ -13,7 +13,8 @@ title: "Publications · Xinyu Zhang"
   <title>Publications · Xinyu Zhang</title>
   <link rel="canonical" href="https://xinyuzhang.net/publications/">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/css/personal.css?v=22">
+  <link rel="stylesheet" href="/assets/css/personal.css?v=23">
+  <script src="/assets/js/publication-search.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -47,9 +48,25 @@ title: "Publications · Xinyu Zhang"
     <div class="profile-content">
       <section id="publications" class="publications-section" aria-labelledby="publications-heading">
         <h1 id="publications-heading">Publications</h1>
-        <ul class="publication-list">
-          <li>
-            <h2 class="publication-title">Can We Trust LLM Security Research? A Reproducibility Study of Large Language Model Security Papers in Tier-1 Security Conferences</h2>
+        <form class="publication-search" role="search" aria-label="Search publications" hidden>
+          <label class="visually-hidden" for="publication-query">Search publications by title, author, venue, or year</label>
+          <div class="publication-search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+            <input id="publication-query" name="q" type="search" placeholder="Search title, author, venue, or year…" autocomplete="off" aria-controls="publication-search-results" aria-describedby="publication-search-status">
+            <button class="search-clear" type="reset" hidden>Clear</button>
+            <button class="search-submit" type="submit">Search</button>
+          </div>
+          <p id="publication-search-status" class="publication-search-status" role="status" aria-live="polite" aria-atomic="true"></p>
+          <div id="publication-search-results" class="publication-search-results" hidden>
+            <ul aria-label="Matching publications"></ul>
+          </div>
+        </form>
+
+        <section class="publication-year-group" aria-labelledby="year-2027">
+          <h2 class="publication-year" id="year-2027">2027</h2>
+          <ul class="publication-list">
+          <li id="llm-security-reproducibility" tabindex="-1">
+            <h3 class="publication-title">Can We Trust LLM Security Research? A Reproducibility Study of Large Language Model Security Papers in Tier-1 Security Conferences</h3>
             <p class="publication-authors">Zeyuan Chen, Ye Leng, Chi Cui, Mengfei Liang, Bo Shao, <strong>Xinyu Zhang</strong>, Yun Shen, Michael Backes, Xinyue Shen, Yang Zhang</p>
             <p class="publication-venue">IEEE Symposium on Security and Privacy (<strong>S&amp;P</strong>), 2027</p>
             <div class="publication-links" role="group" aria-label="Can We Trust LLM Security Research resources">
@@ -58,8 +75,14 @@ title: "Publications · Xinyu Zhang"
               <span role="link" aria-disabled="true" title="Link not available yet">Code</span>
             </div>
           </li>
-          <li>
-            <h2 class="publication-title">PersonaHate: A Scalable Persona-Based Data Synthesis Pipeline for Hate Speech Analysis</h2>
+          </ul>
+        </section>
+
+        <section class="publication-year-group" aria-labelledby="year-2026">
+          <h2 class="publication-year" id="year-2026">2026</h2>
+          <ul class="publication-list">
+          <li id="personahate" tabindex="-1">
+            <h3 class="publication-title">PersonaHate: A Scalable Persona-Based Data Synthesis Pipeline for Hate Speech Analysis</h3>
             <p class="publication-authors"><strong>Xinyu Zhang</strong>, Ziqing Yang, Michael Backes, Yang Zhang</p>
             <p class="publication-venue">ACM Conference on Computer and Communications Security (<strong>CCS</strong>), 2026</p>
             <div class="publication-links" role="group" aria-label="PersonaHate resources">
@@ -68,8 +91,8 @@ title: "Publications · Xinyu Zhang"
               <span role="link" aria-disabled="true" title="Link not available yet">Code</span>
             </div>
           </li>
-          <li>
-            <h2 class="publication-title"><a href="https://arxiv.org/abs/2511.22441">GEO-Detective: Unveiling Location Privacy Risks in Images with LLM Agents</a></h2>
+          <li id="geo-detective" tabindex="-1">
+            <h3 class="publication-title"><a href="https://arxiv.org/abs/2511.22441">GEO-Detective: Unveiling Location Privacy Risks in Images with LLM Agents</a></h3>
             <p class="publication-authors"><strong>Xinyu Zhang</strong>, Yixin Wu, Boyang Zhang, Chenhao Lin, Chao Shen, Michael Backes, Yang Zhang</p>
             <p class="publication-venue">European Conference on Computer Vision (<strong>ECCV</strong>), 2026</p>
             <div class="publication-links" role="group" aria-label="GEO-Detective resources">
@@ -78,7 +101,8 @@ title: "Publications · Xinyu Zhang"
               <span role="link" aria-disabled="true" title="Link not available yet">Code</span>
             </div>
           </li>
-        </ul>
+          </ul>
+        </section>
       </section>
     </div>
   </main>
